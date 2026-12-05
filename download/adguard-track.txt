@@ -202,6 +202,8 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||ib.snssdk.com^
 ||xlog.snssdk.com^
 ||log.snssdk.com^
+||stats.bingr.one^
+||wstats.cyou^
 ||pv-track.pxtrkapp.com^
 ||nmgassets.com^
 ||bids.ws^
@@ -488632,6 +488634,7 @@ zy4jviawqldmteoh.view.s11.sfmc-osl.com$image
 /^https:\/\/cs\d{3}\.\w+\.com\/cscript\/\d{3}\/[\w\d]+\.js$/$script,3p,match-case
 !+ NOT_OPTIMIZED
 /.well-known/private-click-measurement
+/fdn/bootstrap/|$script
 /wp-json/mc-jtt/v1/o|
 /api/viewcontent.php?
 /.well-known/shopify/fec/produce
@@ -489375,6 +489378,7 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||subsplease.org/analytics
 ||french-stream.net/hists/
 ||ads.x5media.ru/api/v*/pixel/
 ||online-serial.com/stat|
@@ -499643,6 +499647,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||bluenest.net^
 ||bluepontoons.com^
 ||bluevinebooks.com^
+||bluntscalpel.com^
 ||blushingbeast.com^
 ||blushingbread.com^
 ||boardbumpers.com^
@@ -499924,6 +499929,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||cosplaygalaxy.com^
 ||costumeoffers.com^
 ||costwinner.com^
+||countercommon.com^
 ||couponbright.com^
 ||couponrail.com^
 ||courageousbaby.com^
@@ -500000,6 +500006,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||dandyglow.com^
 ||dapperdiscussion.com^
 ||darkartsyoga.com^
+||darklinear.net^
 ||darngavel.com^
 ||dashingdrop.com^
 ||dataconsumed.com^
@@ -500089,6 +500096,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||dotshellmain.com^
 ||doubtdrawer.com^
 ||dq95d35.com^
+||dragcal.com^
 ||dragonbats.com^
 ||dragontamer.net^
 ||drainpaste.com^
