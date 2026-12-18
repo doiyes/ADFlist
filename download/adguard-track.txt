@@ -534454,6 +534454,7 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+/^https:\/\/www\.upday\.com\/[a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9][a-z0-9]\.js$/$script,match-case,domain=upday.com
 ||api.seel.com/gateway/frontend/api/push-event|
 getmatch.ru##+js(set-local-storage-item, ca_landing_anon_id, $remove$)
 ||getmatch.ru/api/analytics/
@@ -540787,7 +540788,7 @@ dlsdk.appsflyersdk.com^
 ||*launches.appsflyersdk.com^
 ||*conversions.appsflyersdk.com^
 ||*register.appsflyersdk.com^
-||lklfwu-inapps.appsflyersdk.com^
+-inapps.appsflyersdk.com^
 ||adrevenue.appsflyer.com^
 ||api.appsflyer.com^
 ||api2.appsflyer.com^
@@ -540837,6 +540838,7 @@ dlsdk.appsflyer.com^
 ||int.vaicore.xyz^
 ||int.vlancaa.fun^
 ||tok.vaicore.xyz^
+||hermes-api.learnings.ai^
 ||log.elementagames.com^
 ||dp-collect.elementagames.com^
 ||evt.red-conversion.com^
@@ -544792,6 +544794,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||bleedlight.com^
 ||blesspizzas.com^
 ||blisscalendar.com^
+||blissfulbackyard.com^
 ||blissfulcrescendo.com^
 ||blissfullagoon.com^
 ||blitzcampaigns.com^
@@ -545005,6 +545008,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||cloudhustles.com^
 ||cloudjumbo.com^
 ||cloudninefresh.com^
+||clovehall.com^
 ||cloverkeys.com^
 ||clumsycar.com^
 ||clutchcourses.com^
