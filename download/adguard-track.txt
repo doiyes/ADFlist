@@ -260,7 +260,6 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||nmgassets.com^
 ||bids.ws^
 ||pv-track.venatus.com^
-||cdn.diginetica.net^
 ||adcanvas.com^$3p
 ||ingest.statdive.com^$3p
 ||clerk-telemetry.com^
@@ -1821,6 +1820,7 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||fbthirdpartypixel.com^$3p
 ||tracking.parte.com^$3p
 ||permutive.app^$3p
+||prmutv.co^$3p
 ||f.sen.seg.br^$3p
 ||stat-feedot.ru^$3p
 ||analytics.kkb.com.tr^$3p
@@ -117994,6 +117994,8 @@ biteki.com##.slick-slide > div[id] + script:upward(1):remove()
 ||countly.
 ||countly-
 |piwik.
+||px.washingtonpost.com^
+||rt.hwupgrade.it^
 ||matomo.5element.by^
 ||snap.licdn.com^
 ||px.srvcs.tumblr.com^
@@ -534465,7 +534467,11 @@ mexc.com##+js(set-local-storage-item, _yjsu_yjad, $remove$)
 /prod/dfm/t8y9347t.min.js$redirect=noop.txt,important,domain=dailycamera.com,image,media,subdocument,stylesheet,script,xhr,other
 ||google-analytics.com^$object,redirect=noop.js,script
 ||googletagmanager.com/gtag/$3p,object,redirect=noop.js,script
+$domain=gettr.com|raycast.com,permissions=loopback-network=()
+$domain=gettr.com|raycast.com,permissions=local-network=()
 @@||nlog.naver.com/n|$domain=search.naver.com|www.naver.com
+||ibaotv.com/xhs/c.js^
+||cdn.diginetica.net/fingerprint/
 ||incogni.com/fpomup/
 ||wikily.gg/*/api/event
 ||hisarhospital.com/fdyr/
@@ -544705,8 +544711,10 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||audioarctic.com^
 ||autoanew.com^
 ||autoappearancetraining.com^
+||autoeffort.com^
 ||automaticside.com^
 ||automaticturkey.com^
+||autoooze.com^
 ||autoowns.com^
 ||availablerest.com^
 ||avalonalbum.com^
@@ -545063,6 +545071,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||codingunlocked.com^
 ||coffeefire.net^
 ||coffeesidehustle.com^
+||cohesivemind.com^
 ||coldbalance.com^
 ||coldcallpro.com^
 ||coldcrucible.com^
@@ -545295,6 +545304,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||dodgebugs.com^
 ||doeeyeddear.com^
 ||dogcollarfavourbluff.com^
+||doghunter.net^
 ||dollarbouquet.com^
 ||dollardelta.com^
 ||dollarpuzzle.com^
@@ -545422,6 +545432,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||executeknowledge.com^
 ||exhibitsneeze.com^
 ||existholistic.com^
+||existingwell.com^
 ||exitblocked.com^
 ||expansioneggnog.com^
 ||expertfang.com^
@@ -545431,6 +545442,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||extraliner.com^
 ||extralocker.com^
 ||extramonies.com^
+||extrataco.com^
 ||exuberantedge.com^
 ||fabcharting.com^
 ||fabledglory.com^
@@ -545487,6 +545499,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||feralfop.com^
 ||fewjuice.com^
 ||fewkittens.com^
+||fictioncoop.com^
 ||fieldconfig.com^
 ||figsprotein.com^
 ||figurehunter.net^
@@ -545550,6 +545563,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||flutteringfireman.com^
 ||fluxdecor.com^
 ||flyflightstar.com^
+||flyrighttees.com^
 ||flystranger.com^
 ||flysupercars.com^
 ||flyyoung.net^
@@ -545591,6 +545605,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||friedone.com^
 ||friendlycrayon.com^
 ||friendlyfold.com^
+||friendlylook.com^
 ||frogator.com^
 ||fronttoad.com^
 ||frozekitchen.com^
@@ -547472,6 +547487,7 @@ demae-can.com##+js(remove-attr, data-trm-action|data-trm-category|data-trm-label
 ||wordchip.com^
 ||wordsthatfit.com^
 ||workhorsefunds.com^
+||workingeagle.com^
 ||workoperation.com^
 ||workplacelight.com^
 ||workwithdrones.com^
@@ -547546,7 +547562,7 @@ madewell.com##+js(cookie-remover, dns_cookie)
 visible.com##+js(set-local-storage-item, browser-ids, $remove$)
 usaa.com##+js(set-cookie, GPC, 1, , reload, 1)
 bolighub.dk##+js(acs, document.getElementsByTagName, gtm.js)
-birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
+birdsandblooms.com,familyhandyman.com,foxbusiness.com,foxnews.com,krem.com,nbcsports.com,oregonlive.com,rd.com,tasteofhome.com,thefashionspot.com,thehealthy.com,vancouversun.com,variety.com##+js(abort-current-inline-script, setTimeout, succeedscene.com)
 tweaktown.com##+js(acis, decodeURI, QS02)
 danslescoulisses.com,kiiitv.com,nationalpost.com,news.com.au,sacbee.com##+js(acs, decodeURI, /Array\.isArray.+?\.unshift|\|pubads|blocker/)
 iphoneincanada.ca##+js(acs, document.createElement, __apNoHold)
