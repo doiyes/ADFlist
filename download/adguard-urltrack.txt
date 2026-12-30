@@ -1942,6 +1942,7 @@ $removeparam=clid,domain=adguard-vpn.*|adguardvpn-help.*
 ||music.apple.com^$removeparam=itscg
 ||netflix.com^$removeparam=trackId
 ||netflix.com^$removeparam=tctx
+||netflix.com^$removeparam=trkid
 ||target.georiot.com/Proxy.ashx$removeparam=tsid
 ||kamigame.jp^$removeparam=kamigame_source
 ||shop.hololivepro.com^$removeparam=pr_rec_id
